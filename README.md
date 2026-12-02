@@ -1,11 +1,11 @@
 # Bidding & FX
 
+![Python][tech-python] ![FastAPI][tech-fastapi] ![React][tech-react] ![TypeScript][tech-typescript] ![PostgreSQL][tech-postgresql] ![dbt][tech-dbt] ![Apache Airflow][tech-apache-airflow] ![Docker Compose][tech-docker-compose]
+
 A small data engineering portfolio project with a practical frontend: add a
 project, enter its incoming and outgoing cash flows, and see how PHP/USD rates
 affect its estimated profit. Use the slider to try other rates without changing
 saved amounts.
-
-**React · FastAPI · PostgreSQL · dbt · Airflow**
 
 ## What it does
 
@@ -270,3 +270,12 @@ The provider is fixed to [Frankfurter's ECB route](https://frankfurter.dev/), us
 [ECB reference-rate data](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html).
 Airflow uses its documented [standalone quick start](https://airflow.apache.org/docs/apache-airflow/stable/start.html).
 No source-rate fallback or FX forecasting is included.
+
+[tech-apache-airflow]: https://img.shields.io/badge/Apache%20Airflow-E6E6E6?style=flat-square&logo=apacheairflow&logoColor=black
+[tech-dbt]: https://img.shields.io/badge/dbt-FF694B?style=flat-square
+[tech-docker-compose]: https://img.shields.io/badge/Docker%20Compose-2496ED?style=flat-square&logo=docker&logoColor=white
+[tech-fastapi]: https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white
+[tech-postgresql]: https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white
+[tech-python]: https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white
+[tech-react]: https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black
+[tech-typescript]: https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white
