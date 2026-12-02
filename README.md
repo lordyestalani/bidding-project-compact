@@ -2,6 +2,10 @@
 
 ![Python][tech-python] ![FastAPI][tech-fastapi] ![React][tech-react] ![TypeScript][tech-typescript] ![PostgreSQL][tech-postgresql] ![dbt][tech-dbt] ![Apache Airflow][tech-apache-airflow] ![Docker Compose][tech-docker-compose]
 
+**Build and serving** ![Psycopg][tech-psycopg] ![Vite][tech-vite] ![Nginx][tech-nginx]
+
+**Verification** ![pytest][tech-pytest] ![Vitest][tech-vitest] ![Playwright][tech-playwright] ![GitHub Actions][tech-github-actions]
+
 A small data engineering portfolio project with a practical frontend: add a
 project, enter its incoming and outgoing cash flows, and see how PHP/USD rates
 affect its estimated profit. Use the slider to try other rates without changing
@@ -275,7 +279,14 @@ No source-rate fallback or FX forecasting is included.
 [tech-dbt]: https://img.shields.io/badge/dbt-FF694B?style=flat-square
 [tech-docker-compose]: https://img.shields.io/badge/Docker%20Compose-2496ED?style=flat-square&logo=docker&logoColor=white
 [tech-fastapi]: https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white
+[tech-github-actions]: https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white
+[tech-nginx]: https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white
+[tech-playwright]: https://img.shields.io/badge/Playwright-2E8B57?style=flat-square
 [tech-postgresql]: https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white
+[tech-psycopg]: https://img.shields.io/badge/Psycopg-336791?style=flat-square
+[tech-pytest]: https://img.shields.io/badge/pytest-0A819B?style=flat-square&logo=pytest&logoColor=white
 [tech-python]: https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white
 [tech-react]: https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black
 [tech-typescript]: https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white
+[tech-vite]: https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white
+[tech-vitest]: https://img.shields.io/badge/Vitest-729B1B?style=flat-square&logo=vitest&logoColor=white
