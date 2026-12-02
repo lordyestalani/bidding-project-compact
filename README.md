@@ -1,10 +1,6 @@
 # Bidding & FX
 
-![Python][tech-python] ![FastAPI][tech-fastapi] ![React][tech-react] ![TypeScript][tech-typescript] ![PostgreSQL][tech-postgresql] ![dbt][tech-dbt] ![Apache Airflow][tech-apache-airflow] ![Docker Compose][tech-docker-compose]
-
-**Build and serving** ![Psycopg][tech-psycopg] ![Vite][tech-vite] ![Nginx][tech-nginx]
-
-**Verification** ![pytest][tech-pytest] ![Vitest][tech-vitest] ![Playwright][tech-playwright] ![GitHub Actions][tech-github-actions]
+![Python][tech-python] ![FastAPI][tech-fastapi] ![React][tech-react] ![TypeScript][tech-typescript] ![PostgreSQL][tech-postgresql] ![dbt][tech-dbt] ![Apache Airflow][tech-apache-airflow] ![Docker Compose][tech-docker-compose] ![Psycopg][tech-psycopg] ![Vite][tech-vite] ![Nginx][tech-nginx] ![pytest][tech-pytest] ![Vitest][tech-vitest] ![Playwright][tech-playwright] ![GitHub Actions][tech-github-actions]
 
 A small data engineering portfolio project with a practical frontend: add a
 project, enter its incoming and outgoing cash flows, and see how PHP/USD rates
@@ -213,6 +209,12 @@ PostgreSQL NUMERIC or Python Decimal. Unknown amounts make an estimate incomplet
 
 [Read the short code walkthrough](docs/walkthrough.md) for the files to follow
 and hand-calculated examples.
+
+## How the stack is used
+
+- **App.** React and TypeScript build the dashboard. Vite builds the frontend, and Nginx serves it and proxies requests to the Python FastAPI service.
+- **Rates and storage.** Apache Airflow schedules exchange-rate ingestion. dbt validates and transforms observations, and Psycopg connects the Python services to PostgreSQL.
+- **Run and verify.** Docker Compose runs the local services. pytest covers Python and data workflows, Vitest checks the frontend, and Playwright drives browser tests. GitHub Actions runs the test suite.
 
 ## Repository map
 
